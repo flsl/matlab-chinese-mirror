@@ -1,0 +1,25 @@
+<table>
+<thead><tr><th>版本名称</th><th>下载地址</th></tr></thead>
+<tbody>
+<tr><td>[windows安装包]matlab r2025b安装包</td><td><a href="https://mbd.pub/o/bread/YZWYlJZtaQ==">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2025a安装包</td><td><a href="https://mbd.pub/o/bread/YZWVmJ9yaw==">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2024a安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ9x">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2024b安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ9y">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2023a安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ9v">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2023b安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ9w">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2022a安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ9t">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2022b安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ9u">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2021a安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ9r">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2021b安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ9s">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2020a安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ9p">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2020b安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ9q">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2019a安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ5x">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2019b安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ5y">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2018a安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ5v">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2018b安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ5w">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2017a安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ5t">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2017b安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ5u">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2016b安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ5s">下载</a></td></tr>
+<tr><td>[windows安装包]matlab r2016a安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ5r">下载</a></td></tr>
+</tbody>
+</table>
