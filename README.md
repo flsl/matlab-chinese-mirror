@@ -1,6 +1,7 @@
 <table>
 <thead><tr><th>版本名称</th><th>下载地址</th></tr></thead>
 <tbody>
+<tr><td>[windows安装包]matlab r2026a安装包</td><td><a href="https://mbd.pub/o/bread/YZaUm55tZQ==">下载</a></td></tr>
 <tr><td>[windows安装包]matlab r2025b安装包</td><td><a href="https://mbd.pub/o/bread/YZWYlJZtaQ==">下载</a></td></tr>
 <tr><td>[windows安装包]matlab r2025a安装包</td><td><a href="https://mbd.pub/o/bread/YZWVmJ9yaw==">下载</a></td></tr>
 <tr><td>[windows安装包]matlab r2024a安装包</td><td><a href="https://mbd.pub/o/bread/Z56clZ9x">下载</a></td></tr>
